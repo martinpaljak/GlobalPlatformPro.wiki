@@ -1,5 +1,5 @@
 # Before you begin
-You really need to know the ISD keys ...
+You really-_really_-**really** need to know the ISD keys...
 
 ## Choosing the reader
 Most users have only a single smart card reader connected to the system at a time. Some people have several readers visible on the PC/SC layer: an embedded 3G/4G modem which exposes its SIM slot as a reader, always connected Yubikey, virtual readers created by SDK-s, or an embedded reader in a laptop that is not suitable for some operations. GlobalPlatformPro allows to fine tune the default reader via environment variables.
