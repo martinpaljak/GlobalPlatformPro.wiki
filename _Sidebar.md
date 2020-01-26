@@ -3,6 +3,7 @@
 * [[Keys]]
   * [[Plaintext keys|Keys#plaintext-keys]]
   * [[Key diversification|Keys#diversification]]
+* [[Frequently Asked Questions]]
 * [[Application management]]
   * [[Installing|Application management#installing]]
   * [[Deleting|Application management#deleting]]
