@@ -15,4 +15,4 @@
 * [[Frequently Asked Questions]]
 
 **Development**
-* [[Building]]
+* [[Building and dependancies|Building]]
