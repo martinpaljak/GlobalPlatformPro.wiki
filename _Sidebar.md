@@ -1,5 +1,6 @@
 **Usage**
 * [[Getting started]]
+  * [[Installing|Getting started#installing|]]
 * [[Keys]]
   * [[Plaintext keys|Keys#plaintext-keys]]
   * [[Key diversification|Keys#diversification]]
