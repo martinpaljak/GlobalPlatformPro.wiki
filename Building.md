@@ -22,7 +22,7 @@ Then add the dependency:
 <dependency>
     <groupId>com.github.martinpaljak</groupId>
     <artifactId>globalplatformpro</artifactId>
-    <version>20.08.12</version>
+    <version>20.01.23</version>
 </dependency>
 
 ```
