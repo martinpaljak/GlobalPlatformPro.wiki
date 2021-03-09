@@ -4,7 +4,6 @@
 * [[Keys]]
   * [[Plaintext keys|Keys#plaintext-keys]]
   * [[Key diversification|Keys#diversification]]
-* [[Frequently Asked Questions]]
 * [[Application management]]
   * [[Installing|Application management#installing]]
   * [[Deleting|Application management#deleting]]
@@ -13,6 +12,7 @@
   * [[SECURED|Lifecycle management#secured-stage]]
 * [[Supplementary security domains]]
 * [[Secure Element Access Control]]
+* [[Frequently Asked Questions]]
 
 **Development**
 * [[Building]]
