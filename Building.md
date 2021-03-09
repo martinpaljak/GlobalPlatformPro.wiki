@@ -7,7 +7,7 @@ Building GlobalPlatformPro from the source is simple and straightforward. JDK 11
     # use ./tool/target/gp.jar
 
 ## Maven dependency
-Releases are published to [`https://javacard.pro/maven/`](https://javacard.pro/maven/). To use it, add this to your `pom.xml`:
+Releases are published to [`https://javacard.pro/maven/`](https://javacard.pro/maven/). To use it, add the repository to your `pom.xml`:
 
 ```xml
 <repositories>
@@ -16,6 +16,15 @@ Releases are published to [`https://javacard.pro/maven/`](https://javacard.pro/m
         <url>https://javacard.pro/maven/</url>
     </repository>
 </repositories>
+```
+Then add the dependency:
+```xml
+<dependency>
+    <groupId>com.github.martinpaljak</groupId>
+    <artifactId>globalplatformpro</artifactId>
+    <version>20.08.12</version>
+</dependency>
+
 ```
 
 Occasionally some versions _MAY_ be pushed to Maven Central.
