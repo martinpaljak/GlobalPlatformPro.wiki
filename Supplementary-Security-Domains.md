@@ -1,5 +1,5 @@
 ## Creating SSD-s
-Supplementary security domains can be created with `-domain`. Add additional privileges with `-privs` and installation parameters with `-params`. The default package and application ID can be changed with `-pkg` and `-app`.
+Supplementary security domains can be created with `-domain`. Add additional privileges with `-privs` and installation parameters with `-params`. The default package and application ID used to instantiate security domains can be changed with `-pkg` and `-app`, _if required_.
 
 To specify extradition right for the newly created SSD, use `-allow-to` to be able to extradite apps to the SSD and `-allow-from` to be able to extradite applications from the SSD. If you need to add additional installation parameters to the SSD, also construct the necessary privileges block within the parameters block _manually_.
 
