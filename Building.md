@@ -17,7 +17,7 @@ Releases are published to [`https://javacard.pro/maven/`](https://javacard.pro/m
     </repository>
 </repositories>
 ```
-Then add the dependency:
+Then add the dependency (check the version from [release area](https://github.com/martinpaljak/GlobalPlatformPro/releases)):
 ```xml
 <dependency>
     <groupId>com.github.martinpaljak</groupId>
