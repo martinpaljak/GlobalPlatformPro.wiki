@@ -22,8 +22,7 @@ Building JavaCard applets is equally pleasing with [ant-javacard](https://github
 ```shell
 git clone https://github.com/martinpaljak/GlobalPlatformPro
 cd GlobalPlatformPro
-mvn package # build with maven, producing ./target/gp.jar
-ant # optimize with ProGuard, producing ./gp.jar
+./mvnw package # build with maven, producing ./target/gp.jar
 ```
 
 ## NEWS
