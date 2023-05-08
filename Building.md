@@ -1,5 +1,5 @@
 # Building GlobalPlatformPro from source
-Building GlobalPlatformPro from the source is simple and straightforward. JDK 11 LTS is requires.
+Building GlobalPlatformPro from the source is simple and straightforward. JDK 11 LTS is required.
 
     git clone https://github.com/martinpaljak/globalplatformpro
     cd globalplatformpro
