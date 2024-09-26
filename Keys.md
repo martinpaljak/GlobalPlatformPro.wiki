@@ -47,5 +47,7 @@ Whitespace and any '0x' in front of literal hex is removed. A valid template tha
 > [!IMPORTANT]
 > Be sure to use single quotes when specifying the KDF template, so that shell would not interpret the `$` symbols!
 
+The master key and diversification template can also be set in environment variables `$GP_KEY` and `$GP_KEY_KDF`.
+
 ## Custom key provider
 For keeping master keys in a HSM, fetching per-card keys from a database or for implementing custom key diversification methods, subclass `GPCardKeys`. TODO: using custom providers from command line
