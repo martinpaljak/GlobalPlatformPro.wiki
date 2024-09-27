@@ -11,7 +11,7 @@ The `gp` command line tool (and all command samples) use the `40..4F` test key b
 # Plaintext keys
 You need three keys to make use of the card manager with SCP01, SCP02 or SCP03: ENC, MAC and DEK. If you have the actual keys and they are all different, you can specify them with `-key-enc`, `-key-mac` and `-key-dek` on the command line. Alternatively, if there is just a single key (like is assumed by the default test key with the value `40..4F`) you can use `-key` to specify it.
 
-Alternatively, if `$GP_KEY_ENC`, `$GP_KEY_MAC` and `$GP_KEY_DEK` are set in the environment, those values will be used. Specifying keys on the command line overrides the environment.
+Alternatively, if `$GP_KEY_ENC`, `$GP_KEY_MAC` and `$GP_KEY_DEK` (or `$GP_KEY`) are set in the environment, those values will be used. Specifying keys on the command line overrides the environment.
 
 # Diversification
 Key diversification is a process of deriving keys from a master key using some card specific unique data. This way each card has different keys. 
