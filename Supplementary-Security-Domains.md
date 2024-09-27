@@ -21,4 +21,4 @@ A new tree is one which has itself as root. Create it with
     gp -move <AID> -to <AID>
 
 ### Working with (mandatory) DAP
-DAP requires CAP files to be signed. Use [capfile](https://github.com/martinpaljak/capfile) for that. Create the SSD with `DAPVerification` privilege and load the public key to the SSD with `-put-key`. Keep in mind that removing a SSD with `MandatedDAPVerification` is usually not possible, nor is updating the DAP key.
+DAP requires CAP files to be signed. To automatically sign CAP files, use --dap-key. The default hash is still 'SHA1', use `--sha256` to use `SHA-256` instead. Create the SSD with `DAPVerification` privilege and load the public key to the SSD with `-put-key`. Keep in mind that removing a SSD with `MandatedDAPVerification` is usually not possible, nor is changing/updating the DAP key.
