@@ -1,15 +1,17 @@
 # Before you begin ...
-‼️ ‼️ ‼️ You really-_really_-**really** need to know the (I)SD keys... 
+> [!WARNING]
+> You really-_really_-**really** need to know the (I)SD keys... 
 
 ## Installing
 GlobalPlatformPro requires Java and a smart card reader (PC/SC).
 
 ### Java
-JDK 11 LTS is recommended, JDK 8 LTS is still supported. [AdoptOpenJDK](https://adoptopenjdk.net) build is recommended. When installing the JDK on Windows and you want to use the packaged `.exe`, be sure to select the installation option `JavaSoft (Oracle) registry keys` or the .exe will not be able to find the JRE!
+JDK 11 LTS or later is required (for JavaCard development, see https://github.com/martinpaljak/ant-javacard/wiki/JavaCard-SDK-and-JDK-version-compatibility) . [AdoptOpenJDK](https://adoptium.net/) build is recommended. When installing the JDK on Windows and you want to use the packaged `.exe`, be sure to select the installation option `JavaSoft (Oracle) registry keys` or the .exe will not be able to find the JRE!
 
 GPPro is distributed as a self-contained JAR file, to be executed with `java -jar gp.jar`. On Windows, `gp.exe` is equivalent to `java -jar gp.jar`.
 
-👉 Both invocations are shorthanded as `gp` in samples and documentation!
+> [!NOTE]
+> Both invocations are shorthanded as `gp` in samples and documentation!
 
 
 ## Choosing the reader
