@@ -49,5 +49,14 @@ Whitespace and any '0x' in front of literal hex is removed. A valid template tha
 
 The master key and diversification template can also be set in environment variables `$GP_KEY` and `$GP_KEY_KDF`.
 
+These diversification schemes are built into GlobalPlatformPro and can be used by name:
+
+| Name    | Template                                                  |
+|:--------|:----------------------------------------------------------|
+| `emv`   | `$4 $5 $6 $7 $8 $9 0xF0 $k $4 $5 $6 $7 $8 $9 0x0F $k`     |
+| `visa2` | `$0 $1 $4 $5 $6 $7 0xF0 $k $0 $1 $4 $5 $6 $7 0x0F $k`     |
+| `visa`  | `$0 $1 $2 $3 $8 $9 0xF0 $k $0 $1 $2 $3 $8 $9 0x0F $k`     |
+| `kdf3`  | `$_ 0x00 0x00 0x00 $k 0x00 $0 $1 $2 $3 $4 $5 $6 $7 $8 $9` |
+
 ## Custom key provider
 For keeping master keys in a HSM, fetching per-card keys from a database or for implementing custom key diversification methods, subclass `GPCardKeys`. TODO: using custom providers from command line
