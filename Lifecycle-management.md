@@ -1,11 +1,13 @@
-GlobalPlatformPro focuses on application management during development stage, but it is also a Swiss Army knife for card lifecycle management.
+> [!NOTE]
+> GlobalPlatformPro focuses on application management during development stage, but it is also a Swiss Army knife for card lifecycle management.
 
 ## `OP_READY` and `INITIALIZED` stages
 Most of the preparations should be done in OP_READY state. The exact difference between `OP_READY` and `INITIALIZED` is not precisely defined and depends on specific cards and vendors. Features of the card, management keys and supplementary security domains should be fixed in this stage.
 
 Use `$ gp -i` (failsafe) and `$ gp -lv` (requires keys) to get an overview of the card, before continuing.
 
-> **NB! Some of these operations are only available ONCE and are irreversible!**
+> [!WARNING]
+> **Some of these operations are only available ONCE and are irreversible! All lifecycle changes are one way only.**
 
 Please note that not all features are available with all cards and actual usage restrictions vary depending on the card.
 
@@ -36,7 +38,8 @@ ICPersonalizationDate=8075 (2018-03-16)
 ICPersonalizationEquipmentID=22222222
 ```
 
-NB! On some cards this can only be done ONCE!
+> [!WARNING]
+> On some cards this can only be done ONCE!
 
 ### Changing ISD AID
 The standard AID for Issuer Security Domain is `A000000151000000` (or `A000000003000000` on older cards). Actual AID can be checked with `$ gp -l`:
@@ -58,12 +61,14 @@ ISD: 112233445566 (INITIALIZED)
      Privs:   SecurityDomain, CardLock, CardTerminate, CardReset, ...
 ...
 ```
-> Tip: do not change the ISD AID unless you know what and why.
+> [!TIP]
+> Do not change the ISD AID unless you know what and why.
 
 ### Transitioning to `SECURED` state
 Once preparations are done and before the card is put into use, it should be set to `SECURED` state. The transition is `OP_READY` -> `INITIALIZED` -> `SECURED`. This transition path is irreversible. To transition the card to `INITIALIZED` state, use `$ gp -initialize-card`. To transition the card to `SECURED` state, use `$ gp -secure-card`. You can automatically transition to `SECURED` from whatever previous state by using force with `-force`: `$ gp -f -secure-card`
 
-> Note: some cards or card applications have restrictions based on current card state. For example, allowing certain initialization or personalization steps only in `INITIALIZED` state or refusing to execute certain functions normally unless the card is in `SECURED` state.
+> [!NOTE]
+> Some cards or card applications have restrictions based on current card state. For example, allowing certain initialization or personalization steps only in `INITIALIZED` state or refusing to execute certain functions normally unless the card is in `SECURED` state.
 
 ## `SECURED` stage
 
