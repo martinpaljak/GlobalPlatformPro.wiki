@@ -1,4 +1,5 @@
-> Please consult the help output for options that are not described here
+> [!TIP]
+> Please consult the `--help` output for options that are not described here
 
  * List applets (this and following commands open the secure channel and thus can brick your card with wrong keys!):
 
@@ -7,21 +8,18 @@
    How to interpret the output:
     * All AID-s of on-card objects are listed, starting with Issuer Security Domain (`ISD`)
     * Object's type, lifecycle state and privileges are listed below the `AID` line
-    * Applications have type `App` and a state (like `SELECTABLE`) and privileges (like `Default selected`)
-    * Executable Modules (type `ExM`, representing Java packages) are listed together with applets in them (which can be initiated with `--create`)
-    * Security Domains have type `SeD`
+    * Applications have type `APP` and a state (like `SELECTABLE`) and privileges (like `CardReset`)
+    * Executable Modules (type `PKG`, representing Java packages) are listed together with applets in them (which can be initiated with `--create`)
+    * Security Domains have type `DOM`
 
- * Delete current default applet's package and all instances:
-
-        gp -delete -default
 
  * Delete package ```D27600012401``` and all applets from it:
 
-        gp -delete D27600012401
+        gp -f -delete D27600012401
 
  * Install `applet.cap` as default applet (with AID information from the CAP):
 
-        gp -install applet.cap -default
+        gp -install applet.cap -privs CardReset
 
  * Install `applet.cap` (with AID information from the CAP):
 
@@ -41,4 +39,4 @@
 
  * Same as previous, but takes the package/applet AID-s from CAP file and makes the new instance default selected:
 
-        gp -cap OpenPGPApplet.cap -create D2760001240102000000000272950000 -default
+        gp -cap OpenPGPApplet.cap -create D2760001240102000000000272950000 -privs CardReset
