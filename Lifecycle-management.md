@@ -65,7 +65,12 @@ ISD: 112233445566 (INITIALIZED)
 > Do not change the ISD AID unless you know what and why.
 
 ### Transitioning to `SECURED` state
-Once preparations are done and before the card is put into use, it should be set to `SECURED` state. The transition is `OP_READY` -> `INITIALIZED` -> `SECURED`. This transition path is irreversible. To transition the card to `INITIALIZED` state, use `$ gp -initialize-card`. To transition the card to `SECURED` state, use `$ gp -secure-card`. You can automatically transition to `SECURED` from whatever previous state by using force with `-force`: `$ gp -f -secure-card`
+Once preparations are done and before the card is put into use, it should be set to `SECURED` state.
+
+> [!WARNING]
+> The transition is `OP_READY` -> `INITIALIZED` -> `SECURED`. **This transition path is irreversible.**
+
+To transition the card to `INITIALIZED` state, use `$ gp -initialize-card`. To transition the card to `SECURED` state, use `$ gp -secure-card`. You can automatically transition to `SECURED` from whatever previous state by using the force with `-force`: `$ gp -f -secure-card`
 
 > [!NOTE]
 > Some cards or card applications have restrictions based on current card state. For example, allowing certain initialization or personalization steps only in `INITIALIZED` state or refusing to execute certain functions normally unless the card is in `SECURED` state.
