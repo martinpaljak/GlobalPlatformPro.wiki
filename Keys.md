@@ -27,9 +27,7 @@ GPPro supports a bunch of key diversification methods out of the box. To use a m
 While `INITIALIZE UPDATE` command includes key diversification data in the response, unique input can be chosen by card issuer - it could be the full name of the cardholder or something printed onto the card, for example. Similarly, the cryptographic algorithms and methods of shuffling and combining the card-specific data with some key type constants, is not strictly standardised. There are well known methods and also proprietary methods (security through obscurity). Thus, even if you know the master key but not the diversification method, it might not be very useful.
 
 > [!NOTE]
-> The shorthand options `-emv`, `-visa2` and `-kdf3` options are still supported, but deprecated. 
-
-**If you do not know the diversification algorithm, do not ask for help**, but ask your card vendor for information and specification. Only the card vendor can help you.
+> **If you do not know the diversification algorithm, do not ask for help**, but ask your card vendor for information and specification. Only the card vendor can help you.
 
 ## Diversification templates (`next` feature)
 Diversification template can contain variables that are expanded based on the key type and diversification data returned by the card and hex literals.
