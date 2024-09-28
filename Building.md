@@ -26,5 +26,3 @@ Then add the dependency (check the version from [release area](https://github.co
 </dependency>
 
 ```
-
-Occasionally some versions _MAY_ be pushed to Maven Central.
