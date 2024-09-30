@@ -1,6 +1,7 @@
 **Usage**
 * [[Getting started]]
   * [[Installing|Getting started#installing|]]
+* **[Support GlobalPlatformPro development](https://github.com/sponsors/martinpaljak)**
 * [[Keys]]
   * [[Plaintext keys|Keys#plaintext-keys]]
   * [[Key diversification|Keys#diversification]]
@@ -13,6 +14,7 @@
 * [[Supplementary security domains]]
 * [[Secure Element Access Control]]
 * [[Frequently Asked Questions]]
+* [[JavaCard Buyer's Guide]]
 
 **Development**
 * [[Building and dependancies|Building]]
