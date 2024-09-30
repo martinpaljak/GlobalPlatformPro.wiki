@@ -42,7 +42,7 @@ Whitespace and any '0x' in front of literal hex is removed. A valid template tha
 
 > `--key-kdf '$4 $5 $6 $7 $8 $9 0xF0 $k $4 $5 $6 $7 $8 $9 0x0F $k'`
 
-> [!IMPORTANT]
+> [!TIP]
 > Be sure to use single quotes when specifying the KDF template, so that shell would not interpret the `$` symbols!
 
 The master key and diversification template can also be set in environment variables `$GP_KEY` and `$GP_KEY_KDF`.
