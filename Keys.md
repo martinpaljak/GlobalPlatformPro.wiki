@@ -8,13 +8,36 @@ The `gp` command line tool (and all command samples) use the `40..4F` test key b
 > [!WARNING]
 > If you do not have the keys, do not ask for help on Github, but ask your card vendor for the keys instead. **Only the card vendor can help you.**
 
-# Plaintext keys
-You need three keys to make use of the card manager with SCP01, SCP02 or SCP03: ENC, MAC and DEK. If you have the actual keys and they are all different, you can specify them with `-key-enc`, `-key-mac` and `-key-dek` on the command line. Alternatively, if there is just a single key (like is assumed by the default test key with the value `40..4F`) you can use `-key` to specify it.
+## Plaintext keys
 
-Alternatively, if `$GP_KEY_ENC`, `$GP_KEY_MAC` and `$GP_KEY_DEK` (or `$GP_KEY`) are set in the environment, those values will be used. Specifying keys on the command line overrides the environment.
+In order to interact with the card manager SCP01, SCP02, or SCP03 secure channels, you'll need three keys:
 
-# Diversification
-Key diversification is a process of deriving keys from a master key using some card specific unique data. This way each card has different keys. 
+- ENC (Encryption Key)
+- MAC (Messange AUthentication Code Key)
+- DEK (Decryption Key)
+
+However, if you're in possesion of such keys and they are noticeably different from each other - use the CLI to specify them as such: 
+
+- `-key-enc`
+- `-key-mac`
+- `-key-dek`
+
+If however a single key is used for all three purposes (ie. as is such with the default test key `40..4F`), use -key to specify it. 
+
+**Alternatively set the keys using environment variables:**
+
+- $GP_KEY_ENC
+- $GP_KEY_MAC
+- $GP_KEY_DEK
+- $GP_KEY (for a single key)
+
+> Environment variables will be overwritten whenever stricly specified by the CLI (as in: `-key-enc`, `-key-mac`, `-key-dek`) 
+
+## Diversification
+
+In order to ensure robust security features, each card should have different keys. This process is achieved by 
+**Key Diversitifcation** - which derives unique per-card keys from a derived master key and incorporating unique card-specific data to each element.
+
 
 GPPro supports a bunch of key diversification methods out of the box. To use a master key with a key derivation function, specify the known KDF before the key:
 
