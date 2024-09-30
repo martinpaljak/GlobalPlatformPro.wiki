@@ -39,12 +39,21 @@ In order to ensure robust security features, each card should have different key
 **Key Diversitifcation** - which derives unique per-card keys from a derived master key and incorporating unique card-specific data to each element.
 
 
-GPPro supports a bunch of key diversification methods out of the box. To use a master key with a key derivation function, specify the known KDF before the key:
+GPPro supports a bunch of key diversification methods out of the box. In order to utilize a `master key` with a **Key Deriviation Function**(KDF), specify the known KDF name before the key, as such:
 
-    gp -key emv:default # diversify 40..4F key with EMV method with key derivation data from INITIALIZE UPDATE response
-    gp -key emv:404142434445464748494a4b4c4d4e4f # same as above. 'default' is shorthand for the default key bytes
-    gp -key visa2:47454D5850524553534F53414D504C45 # use visa2 diversification with the well-known sample key for Gemalto cards
-    gp -key kdf3:101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f # use the SCP03 KDF3 method with an AES-256 master key
+```sh
+gp -key emv:default
+# Diversify the default test key using the EMV method with data from INITIALIZE UPDATE response
+
+gp -key emv:404142434445464748494A4B4C4D4E4F
+# Same as above, explicitly specifying the default key bytes
+
+gp -key visa2:47454D5850524553534F53414D504C45
+# Use the VISA2 method with a sample key for Gemalto cards
+
+gp -key kdf3:101112131415161718191A1B1C1D1E1F202122232425262728292A2B2C2D2E2F
+# Use the SCP03 KDF3 method with an AES-256 master key
+```
 
 
 While `INITIALIZE UPDATE` command includes key diversification data in the response, unique input can be chosen by card issuer - it could be the full name of the cardholder or something printed onto the card, for example. Similarly, the cryptographic algorithms and methods of shuffling and combining the card-specific data with some key type constants, is not strictly standardised. There are well known methods and also proprietary methods (security through obscurity). Thus, even if you know the master key but not the diversification method, it might not be very useful.
@@ -63,7 +72,9 @@ Diversification template can contain variables that are expanded based on the ke
 
 Whitespace and any '0x' in front of literal hex is removed. A valid template that can be provided with `--key-kdf` looks like this (EMV):
 
-> `--key-kdf '$4 $5 $6 $7 $8 $9 0xF0 $k $4 $5 $6 $7 $8 $9 0x0F $k'`
+```shell
+--key-kdf '$4 $5 $6 $7 $8 $9 FF $k $4 $5 $6 $7 $8 $9 0F $k'
+```
 
 > [!TIP]
 > Be sure to use single quotes when specifying the KDF template, so that shell would not interpret the `$` symbols!
