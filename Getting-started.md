@@ -13,6 +13,13 @@ GPPro is distributed as a self-contained JAR file, to be executed with `java -ja
 > [!NOTE]
 > Both invocations are shorthanded as `gp` in samples and documentation!
 
+> [!TIP]
+> On Linux/macOS it is easier to add an alias for your shell, like this:
+> ```shell
+> alias gp="java -jar $PWD/gp.jar"
+> ```
+> Now you can avoid typing `java -jar gp.jar` and `gp` works from any folder.
+
 ## Choosing the reader
 Most users have only a single smart card reader connected to the system at a time. Some people have several readers visible on the PC/SC layer: an embedded 3G/4G modem which exposes its SIM slot as a reader, always connected Yubikey, virtual readers created by SDK-s, or an embedded reader in a laptop that is not suitable for some operations. GlobalPlatformPro allows to fine tune the default reader via environment variables.
 
