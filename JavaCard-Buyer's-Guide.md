@@ -1,8 +1,11 @@
 # JavaCard Buyer's Guide &middot; `2024`
 
+> [!TIP]
+> **TL;DR**: head straight to the **[Shopping List!](#shopping-list)**
+
 JavaCard is an *almost-a-commodity* software platform for creating small applications that run inside a smart card chip. Such applications usually deal with handling of cryptographic keys or otherwise processing cryptographic secrets. While somewhat an open platform with public documentation, a lot is still proprietary and/or covered with broad NDA-s.
 
-> [!TIP]
+> [!NOTE]
 > This is a cheat sheet for buying blank, **developer-friendly JavaCard-s from the Internet**. It comes **AS-IS**, with no endorsements nor warranty!
 
 ## What to ask / look out for
@@ -17,7 +20,7 @@ JavaCard is an *almost-a-commodity* software platform for creating small applica
  * **GlobalPlatform lifecycle**: should be OP_READY, but keep in mind that certain pre-personalization steps (like changin physical characteristics of the chip) may only be done before this state and are usually proprietary. Keep this in mind when actually rolling out.
  * **SIM cards**: many if not all SIM (UICC) cards are JavaCard. Mapping guidelines exist, but SIM related functionality is usually independent of the programmable JavaCard part. SIM toolkit and similar packages must be available on the SIM.
 
-> [!NOTE]
+> [!IMPORTANT]
 > See the [[Keys]] page for more information on Global Platform Secure Channel keys.
 
 ## Manufacturers
@@ -28,18 +31,19 @@ Known manufacturers of JavaCard compatible smart cards, in alphabetical order:
  * [Excelsecu](https://www.excelsecu.com)
  * [Feitian](https://www.ftsafe.com/)
  * [Giesecke & Devrient](https://www.gi-de.com/)
- * [IDEMIA](https://www.idemia.com/)
+ * [IDEMIA](https://www.idemia.com/) _(ex Oberthur, Morpho)_
  * [Infineon](https://www.infineon.com/)
- * [NXP (JCOP)](https://www.nxp.com/)
+ * [NXP (JCOP)](https://www.nxp.com/) _(ex Athena)_
  * [STMicroelectronics](https://www.st.com)
- * [Thales](https://www.thalesgroup.com/en/markets/digital-identity-and-security)
+ * [Thales](https://www.thalesgroup.com/en/markets/digital-identity-and-security) _(ex Gemalto, Axalto, Schlumberger)_
 
-> [!NOTE]
-> Some vendors who don't exist any longer
-> * [Athena](http://www.athena-scs.com/) ([acquired by NXP](http://media.nxp.com/phoenix.zhtml?c=254228&p=irol-newsArticle&ID=2118036))
-> * [Gemalto](http://www.gemalto.com/) (acquired by Thales)
-> * [Morpho](http://www.morpho.com/) (merged with Oberthur, now IDEMIA)
-> * [Oberthur](http://www.oberthur.com/) (merged with Morpho, now IDEMIA)
+# Shopping List
+Availability of various JavaCard-s for mere mortals is _**MUCH**_ better than it was when this guide was first created. GlobalPlatformPro works with virtually any JavaCard available on the free market today (or will work as soon as I get my hands on a new item), as long as you know the keys and other parameters.
+
+- link
+  - description
+- link
+  - description
 
 ## Shops that sell JavaCard-s
 Also in small quantities. In alphabetical order:
@@ -49,10 +53,6 @@ Also in small quantities. In alphabetical order:
  * [MoTechno](http://www.motechno.com/) (DE)
  * [SmartcardFocus](http://www.smartcardfocus.com/) (UK, US)
  * [SmartcardSource](http://www.smartcardsource.com/) (CA)
-
-## Checking for compatibility
-
-[TestedCards document](https://github.com/martinpaljak/GlobalPlatformPro/tree/master/docs/TestedCards) contains a list of smart cards that have been checked to work with [GlobalPlatformPro tool](https://github.com/martinpaljak/GlobalPlatformPro). Simple ```gp -l``` should get you going.
 
 ## Similar documents
  * OpenDNSSEC 2012 [HSM Buyers' Guide](https://wiki.opendnssec.org/display/DOCREF/HSM+Buyers%27+Guide)
