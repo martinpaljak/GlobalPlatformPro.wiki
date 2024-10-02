@@ -45,6 +45,9 @@ Availability of various JavaCard-s for mere mortals is _**MUCH**_ better than it
 - link
   - description
 
+> [!NOTE]
+> There's a considerable number of different sellers on aliexpress, ebay and the likes, with various cards and different levels of services and technical support. Be sure to do your due diligence before!
+
 ## Shops that sell JavaCard-s
 Also in small quantities. In alphabetical order:
 
