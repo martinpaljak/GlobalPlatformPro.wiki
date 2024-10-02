@@ -19,7 +19,7 @@
 
 * [[Supplementary security domains]]
 * [[DAP Verification]]
-* [[Delegated management]]
+* [[Delegated management &amp; receipts]]
 * [[PACE]]
 
 **Development**
