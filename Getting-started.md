@@ -1,5 +1,5 @@
 # Before you begin ...
-> [!WARNING]
+> [!IMPORTANT]
 > You really-_really_-**really** need to know the (I)SD keys of your card ...
 
 ## Installing
