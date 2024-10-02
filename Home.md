@@ -12,13 +12,7 @@ Load and manage applets on compatible JavaCards from command line or from your J
 > [!IMPORTANT]
 > Due to SPAM and malicious activity, wiki editing is open to collaborators only. Please suggest changes in [discussions](https://github.com/martinpaljak/GlobalPlatformPro/discussions).
 
-#### Jump to ...
+----
 
+Start from ...
 # [[Getting Started]]
-
-### License
-
- * [LGPL 3.0](http://www.gnu.org/licenses/lgpl-3.0.html) for derived code and MIT/LGPL3 for original code.
-
-#### Legal disclaimer
-The casual: trademarks to their owners, copyrights to authors, software patents to hell, legal letters to ~~/dev/null~~ PGP key 0x307E3452. Everything is provided AS-IS AND THERE IS A CONSTANT RISK OF DEATH FROM SUDDEN LIGHTNING. Writing in all caps made it look like serious, didn't it?
