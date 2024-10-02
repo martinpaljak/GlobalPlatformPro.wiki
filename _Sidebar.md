@@ -11,10 +11,16 @@
 * [[Lifecycle management]]
   * [[OP_READY & INITIALIZED|Lifecycle management#op_ready-and-initialized-stages]]
   * [[SECURED|Lifecycle management#secured-stage]]
-* [[Supplementary security domains]]
 * [[Secure Element Access Control]]
 * [[Frequently Asked Questions]]
 * [[JavaCard Buyer's Guide]]
+
+**Advanced topics**
+
+* [[Supplementary security domains]]
+* [[DAP Verification]]
+* [[Delegated management]]
+* [[PACE]]
 
 **Development**
 * [[Building and dependancies|Building]]
