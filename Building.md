@@ -16,7 +16,7 @@ Building GlobalPlatformPro from the source is simple and straightforward. JDK 11
  * [Launch4j](http://launch4j.sourceforge.net/) for generating the .exe (BSD/MIT)
  
 
-## Maven dependency
+## Maven dependency and API
 
 > [!NOTE]
 > Maven Central publishing is discontinued.
@@ -38,5 +38,21 @@ Then add the dependency (check the version from [release area](https://github.co
     <artifactId>globalplatformpro</artifactId>
     <version>20.01.23</version>
 </dependency>
-
 ```
+
+> [!WARNING]
+> There are **NO** guarantees on the stability of the API.
+
+The focus of GlobalPlatformPro the command line utility. Efforts are made so that any refactorings needed should only get easier to understand and implement by time, as the library evolves.
+
+ * General rules:
+   * Expect `RuntimeException`-s when things go unexpectedly wrong
+   * `CardException`-s when link layer fails
+   * `GPException`-s when protocol layer fails
+
+## Design principles
+ * focus on real life and practical daily use cases
+ * KISS, YAGNI, DWIM, no-NIH
+ * APDU-chat over anything (`BIBO` - Bytes In, Bytes Out) to (most probably real) devices
+ * thin and self-contained, re-usable, easy to integrate
+ * easily readable, auditable and secure codebase (less is more)
