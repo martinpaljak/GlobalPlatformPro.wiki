@@ -161,34 +161,6 @@ Command line samples assume default test keys of `40..4F`. If you need a custom 
  * Available cards from all major vendors have been tested for basic compatibility: [Athena](http://www.athena-scs.com/), [Gemalto](http://www.gemalto.com/), [Giesecke & Devrient](http://www.gi-de.com/), [Infineon](http://www.infineon.com/), [NXP (JCOP)](http://www.nxp.com/), [Morpho](http://www.morpho.com/), [Oberthur](http://www.oberthur.com/)
    * If you are a smart card vendor please do *[get in touch](#contact)* for clarification and better support!
 
-### History
-
-The ancestor of this code is GPJ (Global Platform for SmartCardIO) which is (still) available from http://gpj.sourceforge.net. I started the project because I felt that messing with cryptic script files was not nice and I wanted to have a simple, open source, usable and native-to-the-rest-of-development-environment (Java) toolchain.
-
-
-### Credits (from GPJ):
-*  Wojciech Mostowski <woj@cs.ru.nl>,
-*  Francois Kooman <F.Kooman@student.science.ru.nl>
-*  Martijn Oostdijk <martijn.oostdijk@gmail.com>
-*  Martin Paljak <martin@martinpaljak.net>
-*  Hendrik Tews
-*  Dusan Kovacevic
-
-### Similar projects
-
-## Upcoming releases and major new features
- * **NEW!** Have a look at [milestones](https://github.com/martinpaljak/GlobalPlatformPro/milestones)
- * T+1 (v0.2.5)
-   * ~~Re-written command line utility~~
-   * ~~Windows .exe for ease of use~~
-   * ~~-lock and -unlock commands for changing secure channel keys~~
- * T+2 (v0.3.0)
-   * ~~SCP03 v1.1.1 and GP2.2.1~~
- * T+X (wishlist)
-   * ~~Support for storing card management keys in PKCS#11 tokens (HSM)~~
-   * GPShell-style scripts (instead of Java)
-   * Simple GUI for basic operations/browsing
-
 ## Design principles
  * focus on real life and practical daily use cases
  * KISS, YAGNI, DWIM, no-NIH
@@ -206,13 +178,6 @@ In regard to GlobalPlatform, the goal is to make simple operations like installi
 ### License
 
  * [LGPL 3.0](http://www.gnu.org/licenses/lgpl-3.0.html) for derived code and MIT/LGPL3 for original code.
-
-### Included/used open source projects
-
- * [BouncyCastle](http://pholser.github.io/jopt-simple/) for OID parsing and NIST SP 800-108/NIST SP 800-38B (MIT)
- * [JOpt Simple](http://pholser.github.io/jopt-simple/) for parsing command line (MIT)
- * [Launch4j](http://launch4j.sourceforge.net/) for generating the .exe (BSD/MIT)
- * [apdu4j](https://github.com/martinpaljak/apdu4j) for APDU access/logging/replaying (MIT)
 
 ### Contact 
 
