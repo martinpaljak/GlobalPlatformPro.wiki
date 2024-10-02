@@ -2,6 +2,12 @@
 
 Both developers and end-users like the simplicity and usability of GlobalPlatformPro. Here are some testimonials.
 
+----
+
+In 2023 GlobalPlatformPro [received a small recognition](https://github.com/martinpaljak/martinpaljak/blob/master/README.md#news) from Google Open Source as a Peer Bonus. (Thanks, [@konstantint](https://github.com/konstantint)!)
+
+----
+
 > Been in the smartcard consumption and coding business for a number of years. Your tool GlobalPlatformPro is just the best as benchmark for applet management. Thanks for such a cool tool.
 >
 > Allen R.
