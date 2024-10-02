@@ -12,9 +12,9 @@ The `gp` command line tool (and all command samples) use the `40..4F` test key b
 
 In order to interact with the card manager SCP01, SCP02, or SCP03 secure channels, you'll need three keys:
 
-- ENC (Encryption Key)
-- MAC (Messange AUthentication Code Key)
-- DEK (Decryption Key)
+- ENC (Encryption key)
+- MAC (Message Authentication Code key)
+- DEK (Data Encryption Key)
 
 However, if you're in possesion of such keys and they are noticeably different from each other - use the CLI to specify them as such: 
 
