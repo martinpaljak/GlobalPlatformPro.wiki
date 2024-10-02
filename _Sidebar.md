@@ -13,14 +13,17 @@
   * [[SECURED|Lifecycle management#secured-stage]]
 * [[Secure Element Access Control]]
 * [[Frequently Asked Questions]]
-* [[JavaCard Buyer's Guide]]
 
 **Advanced topics**
 
 * [[Supplementary security domains]]
-* [[DAP Verification]]
-* [[Delegated management &amp; receipts]]
+* [[DAP Verification|DAP verification]]
+* [[Delegated management &amp; receipts|Delegated Management]]
 * [[PACE]]
 
 **Development**
 * [[Building and dependancies|Building]]
+
+**JavaCard ecosystem**
+* [[JavaCard Buyer's Guide]]
+* [[Similar projects]]
