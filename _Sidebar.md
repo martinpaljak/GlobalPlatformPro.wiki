@@ -5,6 +5,7 @@
 * [[Keys]]
   * [[Plaintext keys|Keys#plaintext-keys]]
   * [[Key diversification|Keys#diversification]]
+* [[Secure Channel Establishment]]
 * [[Application management]]
   * [[Installing|Application management#installing]]
   * [[Deleting|Application management#deleting]]
