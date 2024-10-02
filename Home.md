@@ -20,22 +20,6 @@ Load and manage applets on compatible JavaCards from command line or from your J
 * [Similar projects](#similar-projects)
 * [About & legal](#about)
 
-#### Generic information
-
- * Show some basic information about a card (failsafe):
-
-        java -jar gp.jar -info
-        
-   * On Windows just replace `java -jar gp.jar` with `gp.exe` like this:
-
-            gp.exe -info
-
-   * On Linux it is easier to add an alias to the shell like this:
-
-            alias gp="java -jar $PWD/gp.jar"
-            # Now you can avoid typing `java -jar` and `gp` works from any folder
-            gp -h
-
 #### List / install / delete applets
 > Please consult the help output for options that are not described here
 
