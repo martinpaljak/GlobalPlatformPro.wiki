@@ -10,7 +10,7 @@ The `gp` command line tool (and all command samples) use the `40..4F` test key b
 
 ## Plaintext keys
 
-In order to interact with the card manager SCP01, SCP02, or SCP03 secure channels, you'll need three keys:
+In order to interact with the card manager SCP01, SCP02, or SCP03 secure channel, you'll need three keys:
 
 - ENC (Encryption key)
 - MAC (Message Authentication Code key)
@@ -31,15 +31,15 @@ If however a single key is used for all three purposes (ie. as is such with the 
 - $GP_KEY_DEK
 - $GP_KEY (for a single key)
 
+> [!TIP]
 > Environment variables will be overwritten whenever stricly specified by the CLI (as in: `-key-enc`, `-key-mac`, `-key-dek`) 
 
 ## Diversification
 
 In order to ensure robust security features, each card should have different keys. This process is achieved by 
-**Key Diversitifcation** - which derives unique per-card keys from a derived master key and incorporating unique card-specific data to each element.
+**Key Diversification** - which derives unique per-card keys from a master key by incorporating unique card-specific data to each derived key.
 
-
-GPPro supports a bunch of key diversification methods out of the box. In order to utilize a `master key` with a **Key Deriviation Function**(KDF), specify the known KDF name before the key, as such:
+GPPro supports a bunch of key diversification methods out of the box. In order to utilize a `master key` with a **Key Deriviation Function** (KDF), specify the known KDF name before the key, as such:
 
 ```sh
 gp -key emv:default
