@@ -28,3 +28,4 @@
 
 **JavaCard ecosystem**
 * [[JavaCard Buyer's Guide]]
+* [[Feedback from users|Testimonials]]
