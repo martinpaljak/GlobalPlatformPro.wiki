@@ -8,14 +8,13 @@
 * [[Application management]]
   * [[Installing|Application management#installing]]
   * [[Deleting|Application management#deleting]]
+* [[Frequently Asked Questions]]
+* [[Support & Questions]]
+
+**Advanced topics**
 * [[Lifecycle management]]
   * [[OP_READY & INITIALIZED|Lifecycle management#op_ready-and-initialized-stages]]
   * [[SECURED|Lifecycle management#secured-stage]]
-* [[Secure Element Access Control]]
-* [[Frequently Asked Questions]]
-
-**Advanced topics**
-
 * [[Supplementary security domains]]
 * [[DAP Verification|DAP verification]]
 * [[Delegated management &amp; receipts|Delegated Management]]
