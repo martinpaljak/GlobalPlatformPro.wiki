@@ -5,6 +5,12 @@
 ## Installing
 GlobalPlatformPro requires Java and a smart card reader (PC/SC).
 
+> [!TIP]
+> 🍺 **Homebrew** users can install the latest `gp` command from the `master` branch of GitHub with
+> ```shell
+> brew install martinpaljak/brew/gppro --HEAD # installs the master branch
+> ```
+
 ### Java
 JDK 11 LTS or later is required (for JavaCard development, see [JavaCard SDK and JDK version compatibility](https://github.com/martinpaljak/ant-javacard/wiki/JavaCard-SDK-and-JDK-version-compatibility)).
 
