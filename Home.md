@@ -1,4 +1,5 @@
-# GlobalPlatformPro &nbsp; [![Coverity status](https://scan.coverity.com/projects/4020/badge.svg?flat=1)](https://scan.coverity.com/projects/4020/) [![Latest release](https://img.shields.io/github/release/martinpaljak/GlobalPlatformPro.svg)](FIXME)
+# GlobalPlatformPro &nbsp; [![Coverity status](https://scan.coverity.com/projects/4020/badge.svg?flat=1)](https://scan.coverity.com/projects/4020/) [![Latest release](https://img.shields.io/github/release/martinpaljak/GlobalPlatformPro.svg)](https://github.com/martinpaljak/GlobalPlatformPro/releases/latest)
+
 *&nbsp;&nbsp;from [javacard.pro](http://javacard.pro)*
 
 Load and manage applets on compatible JavaCards from command line or from your Java project with a [Do What I Mean](http://en.wikipedia.org/wiki/DWIM) approach ([testimonials](./docs/Testimonials.md)).
@@ -6,6 +7,7 @@ Load and manage applets on compatible JavaCards from command line or from your J
 > Provides an **easy to use** and **high level** interface that most of the time **JustWorks<sup>(TM)</sup>**, is **flexible** and **[100% open source](#license)**!
 
 Building JavaCard applets is equally pleasing with [ant-javacard](https://github.com/martinpaljak/ant-javacard)
+
 #### Jump to ...
 * [Download](#get-it-now)
 * [Usage](#usage)
@@ -13,30 +15,6 @@ Building JavaCard applets is equally pleasing with [ant-javacard](https://github
 * [Contact & support](#contact)
 * [Similar projects](#similar-projects)
 * [About & legal](#about)
-
-
-### Get it now!
-* Download latest pre-built .JAR or .EXE from [release area](FIXME)
-* Or build it yourself (see [CONTRIBUTING](./CONTRIBUTING.md) for tips), it is really easy:
-
-```shell
-git clone https://github.com/martinpaljak/GlobalPlatformPro
-cd GlobalPlatformPro
-./mvnw package # build with maven, producing ./target/gp.jar
-```
-
-## NEWS
- * SCP03 support in [latest version](FIXME)
- * Tentative [milestones](https://github.com/martinpaljak/GlobalPlatformPro/milestones)
- * [JavaCard Buyer's Guide of 2017](https://github.com/martinpaljak/GlobalPlatformPro/tree/master/docs/JavaCardBuyersGuide)
-
-### Usage
-
-*Beware: [until v0.5 is released](https://github.com/martinpaljak/GlobalPlatformPro/milestones), both command line and Java API are subject to change without notice. Check back often.*
-
-#### Warning about correct keying
-
-Command line samples assume default test keys of `40..4F`. If you need a custom key, specify it with `-key` (you can give separate keyset components with `-key-mac`, `-key-enc` and `-key-kek`. You need to know the details or ask your card provider. Some cards require key diversification with `-emv` or `-visa2` (ask your vendor if unsure). A Key Check Value can be given with `-kcv` option.
 
 #### Generic information
 
