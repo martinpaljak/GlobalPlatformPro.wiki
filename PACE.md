@@ -14,7 +14,7 @@ This is usually required when connecting to privacy-protected devices such as ID
 
 Depending on the card configuration, once the authentication has been done, communication can continue in "plaintext", or with PACE-SM secure messaging (encrypted and authenticated).
 
-## Example #1 - PACE (secure messaging)
+## Example #1 - PACE with secure messaging
 Authenticate with PACE using P-256, CAN "123456" via the application with AID `A000000077010800070000FE00000100`, then send an APDU of `00200001043132333400` via the PACE secure messaging channel:
 
 ```shell
@@ -24,7 +24,7 @@ gp -pace-sm A000000077010800070000FE00000100 -pace-curve secp256r1 -can 1234 -a 
 > [!IMPORTANT]
 > PACE secure channel is global, established before and not related to GlobalPlatform secure channel (SCP). Thus the APDU to be sent in PACE secure channel is "plaintext APDU" (--apdu), not the GlobalPlatform SCP protected APDU (--secure-apdu)
 
-## Example #1 - PACE (authentication only)
+## Example #2 - PACE, authentication only
 Authenticate with PACE using BrainpoolP384r1, CAN "654321" via the application with AID `F0000000000001`, then continue by establishing GlobalPlatform secure channel with default keys (`0x40`..`0x4F`), and listing the auto-detected ISD contents:
 
 ```shell
