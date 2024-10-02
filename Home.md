@@ -9,7 +9,7 @@ Load and manage applets on compatible JavaCards from command line or from your J
 Building JavaCard applets is equally pleasing with [ant-javacard](https://github.com/martinpaljak/ant-javacard)
 
 > [!IMPORTANT]
-> Due to SPAM and malicious activity, wiki editing is open to collaborators only. Please suggest changes in [discussions].(https://github.com/martinpaljak/GlobalPlatformPro/discussions)
+> Due to SPAM and malicious activity, wiki editing is open to collaborators only. Please suggest changes in [discussions](https://github.com/martinpaljak/GlobalPlatformPro/discussions).
 
 #### Jump to ...
 * [Download](#get-it-now)
