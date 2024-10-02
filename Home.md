@@ -6,7 +6,8 @@ Load and manage applets on compatible JavaCards from command line or from your J
 
 > Provides an **easy to use** and **high level** interface that most of the time **JustWorks<sup>(TM)</sup>**, is **flexible** and **[100% open source](#license)**!
 
-Building JavaCard applets is equally pleasing with [ant-javacard](https://github.com/martinpaljak/ant-javacard)
+> [!TIP]
+> Building JavaCard applets is equally pleasing with [ant-javacard](https://github.com/martinpaljak/ant-javacard)
 
 > [!IMPORTANT]
 > Due to SPAM and malicious activity, wiki editing is open to collaborators only. Please suggest changes in [discussions](https://github.com/martinpaljak/GlobalPlatformPro/discussions).
@@ -134,13 +135,6 @@ Building JavaCard applets is equally pleasing with [ant-javacard](https://github
    * Expect ```RuntimeException```-s when things go unexpectedly wrong
    * ```CardException```-s when link layer fails
    * ```GPException```-s when protocol layer fails
-
-### Supported cards
- * **NEW!** [JavaCard Buyer's Guide of 2016](https://github.com/martinpaljak/GlobalPlatformPro/tree/master/docs/JavaCardBuyersGuide)
- * See [TestedCards](https://github.com/martinpaljak/GlobalPlatformPro/tree/master/docs/TestedCards)
- * Generally speaking any modern JavaCard that speaks GlobalPlatform 2.1.1+
- * Available cards from all major vendors have been tested for basic compatibility: [Athena](http://www.athena-scs.com/), [Gemalto](http://www.gemalto.com/), [Giesecke & Devrient](http://www.gi-de.com/), [Infineon](http://www.infineon.com/), [NXP (JCOP)](http://www.nxp.com/), [Morpho](http://www.morpho.com/), [Oberthur](http://www.oberthur.com/)
-   * If you are a smart card vendor please do *[get in touch](#contact)* for clarification and better support!
 
 ## Design principles
  * focus on real life and practical daily use cases
