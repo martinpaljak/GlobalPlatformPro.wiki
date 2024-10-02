@@ -29,6 +29,8 @@ Most users have only a single smart card reader connected to the system at a tim
 > [!TIP]
 > For a non-conclusive list of tested **contactless readers** check out this [nfc4pc](https://github.com/martinpaljak/nfc4pc) wiki page: [Supported Readers](https://github.com/martinpaljak/nfc4pc/wiki/Supported-Readers)
 
+To manually select the reader, specify it as an argument to `-r` / `--reader`. To list available readers, run `gp -r` without an argument.
+
 ### `$GP_READER`
 If you know that you would always want to use a specific reader with GPPro, specify the name of it in `$GP_READER`. It will always be chosen if available.
 
@@ -37,11 +39,14 @@ $ export GP_READER="ACS ACR122U PICC Interface"
 ```
 
 ### `$GP_READER_IGNORE`
-To always ignore certain readers with GPPro, specify fragments of their names in `$GP_READER_IGNORE`, separated by semicolon(s).
+To always ignore certain readers with GPPro, specify fragments of their names in `$GP_READER_IGNORE`, separated by semicolon(s). With the example below the built-in reader and always connected Yubikey will be ignored and a connected external USB reader will be used, no matter its name.
 
 ```shell
 $ export GP_READER_IGNORE="Yubikey;Alcor"
 ```
+
+> [!TIP]
+> Instead of the full reader name, you can always use a case-insensitive substring of the reader name, for as long as it uniquely identifies a single reader in the reader list.
 
 # Debugging tips
 By default, GlobalPlatformPro tries to tell you only relevant information about the operation at hand, and be relatively silent.
