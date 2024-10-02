@@ -1,4 +1,4 @@
-**Basic Usage**
+**Basic usage**
 * [[Getting Started]]
   * [[Installing|Getting started#installing|]]
   * [[Choosing the reader|Getting started#choosing-the-reader]]
