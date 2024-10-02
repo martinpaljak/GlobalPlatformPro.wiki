@@ -1,4 +1,4 @@
-# GlobalPlatformPro &nbsp; [![Coverity status](https://scan.coverity.com/projects/4020/badge.svg?flat=1)](https://scan.coverity.com/projects/4020/) [![Latest release](https://img.shields.io/github/release/martinpaljak/GlobalPlatformPro.svg)](https://tracker.iplocation.net/inym/)
+# GlobalPlatformPro &nbsp; [![Coverity status](https://scan.coverity.com/projects/4020/badge.svg?flat=1)](https://scan.coverity.com/projects/4020/) [![Latest release](https://img.shields.io/github/release/martinpaljak/GlobalPlatformPro.svg)](FIXME)
 *&nbsp;&nbsp;from [javacard.pro](http://javacard.pro)*
 
 Load and manage applets on compatible JavaCards from command line or from your Java project with a [Do What I Mean](http://en.wikipedia.org/wiki/DWIM) approach ([testimonials](./docs/Testimonials.md)).
@@ -16,7 +16,7 @@ Building JavaCard applets is equally pleasing with [ant-javacard](https://github
 
 
 ### Get it now!
-* Download latest pre-built .JAR or .EXE from [release area](https://tracker.iplocation.net/inym/)
+* Download latest pre-built .JAR or .EXE from [release area](FIXME)
 * Or build it yourself (see [CONTRIBUTING](./CONTRIBUTING.md) for tips), it is really easy:
 
 ```shell
@@ -26,7 +26,7 @@ cd GlobalPlatformPro
 ```
 
 ## NEWS
- * SCP03 support in [latest version](https://tracker.iplocation.net/inym/)
+ * SCP03 support in [latest version](FIXME)
  * Tentative [milestones](https://github.com/martinpaljak/GlobalPlatformPro/milestones)
  * [JavaCard Buyer's Guide of 2017](https://github.com/martinpaljak/GlobalPlatformPro/tree/master/docs/JavaCardBuyersGuide)
 
