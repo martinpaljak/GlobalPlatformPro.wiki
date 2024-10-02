@@ -154,16 +154,6 @@ In regard to GlobalPlatform, the goal is to make simple operations like installi
 
  * [LGPL 3.0](http://www.gnu.org/licenses/lgpl-3.0.html) for derived code and MIT/LGPL3 for original code.
 
-### Contact 
-
-* Generic enquiries: martin@martinpaljak.net
-* **For technical support:**
-  * re-run your failing command with ```-d -v -i``` switches and send the output, information about your card and applet/CAP
-  * **Only plaintext** logs. **NO** screenshots, pictures, word documents. **NO** generic questions about java/linux/windows/globalplatform. Questions about jcshell/gpshell/gpj/something else **shall be ignored**.
-  * If unsure, first read about [asking questions](http://www.catb.org/esr/faqs/smart-questions.html)
-* [File an issue on Github](https://github.com/martinpaljak/GlobalPlatformPro/issues/new). Better yet - a pull request!
-* Want to **donate**? E-mail or paypal to martin@martinpaljak.net
-
 #### Legal disclaimer
  The casual: trademarks to their owners, copyrights to authors, software patents to hell, legal letters to ~~/dev/null~~ PGP key 0x307E3452. Everything is provided AS-IS AND THERE IS A CONSTANT RISK OF DEATH FROM SUDDEN LIGHTNING. Writing in all caps made it look like serious, didn't it?
 
