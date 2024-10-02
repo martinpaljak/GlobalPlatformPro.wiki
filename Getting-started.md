@@ -27,7 +27,7 @@ GPPro is distributed as a self-contained JAR file, to be executed with `java -ja
 Most users have only a single smart card reader connected to the system at a time. Some people have several readers visible on the PC/SC layer: an embedded 3G/4G modem which exposes its SIM slot as a reader, always connected Yubikey, virtual readers created by SDK-s, or an embedded reader in a laptop that is not suitable for some operations. GlobalPlatformPro allows to fine tune the default reader via environment variables.
 
 > [!TIP]
-> For a non-conclusive list of tested **contactless readers** check out this [nfc4pc](https://github.com/martinpaljak/nfc4pc) wiki page: [Supported readers](https://github.com/martinpaljak/nfc4pc/wiki/Supported-readers)
+> For a non-conclusive list of tested **contactless readers** check out this [nfc4pc](https://github.com/martinpaljak/nfc4pc) wiki page: [Supported readers](https://github.com/martinpaljak/nfc4pc/wiki/Supported-Readers)
 
 ### `$GP_READER`
 If you know that you would always want to use a specific reader with GPPro, specify the name of it in `$GP_READER`. It will always be chosen if available.
