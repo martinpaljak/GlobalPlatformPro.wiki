@@ -1,4 +1,4 @@
-# GlobalPlatformPro &nbsp; [![Coverity status](https://scan.coverity.com/projects/4020/badge.svg?flat=1)](https://scan.coverity.com/projects/4020/) [![Latest release](https://img.shields.io/github/release/martinpaljak/GlobalPlatformPro.svg)](https://github.com/martinpaljak/GlobalPlatformPro/releases/latest)
+# GlobalPlatformPro &nbsp; [![Latest release](https://img.shields.io/github/release/martinpaljak/GlobalPlatformPro.svg)](https://github.com/martinpaljak/GlobalPlatformPro/releases/latest)
 
 *&nbsp;&nbsp;from [javacard.pro](http://javacard.pro)*
 
