@@ -66,66 +66,6 @@ Load and manage applets on compatible JavaCards from command line or from your J
 
         gp -cap OpenPGPApplet.cap -create D2760001240102000000000272950000 -default
 
-##### Installation options
- * `-default` - makes the applet default selected
- * `-terminate` - gives card lock and card terminate privileges to the applet
- * `-sdomain` - specifies security domain privilege
- * `-params <hex>` - installation parameters for applet
-
-#### Lock / unlock usage
-
- * Set ```010B0371D78377B801F2D62AFC671D95``` key to a card with default ```40..4F``` keys:
-
-        gp -lock 010B0371D78377B801F2D62AFC671D95
-
- * Set default ```40..4F``` keys to card that was previously locked with key ```010B0371D78377B801F2D62AFC671D95```:
-
-        gp -key 010B0371D78377B801F2D62AFC671D95 -unlock
- 
- * Set the default ```40..4F``` keys to a card that uses EMV diversification (like G&D):
-
-        gp -emv -unlock
- 
-    \* note that you will have to use ```--relax``` option after this operation to get rid of the warning about probably needed diversification, which is not true any more.
-
- * Set the default ```40..4F``` keys to a card that uses VISA2 diversification with the well-known mother key on a Gemalto card:
-
-        gp -visa2 -key 47454D5850524553534F53414D504C45 -unlock -mode clr
-
-#### Access Control
-
-#### Debugging options
-
- * Show APDU-s sent to the card:
-   
-   add ```-debug``` or ```-d``` to your command
-
- * Be more verbose about decisions and conditions:
-   
-   add ```-verbose``` or ```-v``` to your command
-
- * Don't use MAC on commands (plain GlobalPlatform syntax):
-
-   add ```-mode clr``` to your command (not supported on all cards)
-
- * Show all options recognized by ```gp``` utility:
-
-   add ```-help``` or ```-h``` or ```--help``` to your ```gp``` command
-
-### Usage from Java
- * For now consult the [command line utility source code](https://github.com/martinpaljak/GlobalPlatformPro/blob/master/src/pro/javacard/gp/GPTool.java)
- * Rudimentary [Javadoc](http://martinpaljak.github.io/GlobalPlatformPro/)
- * General rules:
-   * Expect ```RuntimeException```-s when things go unexpectedly wrong
-   * ```CardException```-s when link layer fails
-   * ```GPException```-s when protocol layer fails
-
-## Design principles
- * focus on real life and practical daily use cases
- * KISS, YAGNI, DWIM, no-NIH
- * APDU-chat over anything that extends `CardChannel` to (most probably real) tokens
- * thin and self-contained, re-usable, easy to integrate
- * easily readable, auditable and secure codebase (less is more)
 
 ## About
 The promise of GlobalPlatformPro is similar to OpenSSL:
@@ -139,7 +79,4 @@ In regard to GlobalPlatform, the goal is to make simple operations like installi
  * [LGPL 3.0](http://www.gnu.org/licenses/lgpl-3.0.html) for derived code and MIT/LGPL3 for original code.
 
 #### Legal disclaimer
- The casual: trademarks to their owners, copyrights to authors, software patents to hell, legal letters to ~~/dev/null~~ PGP key 0x307E3452. Everything is provided AS-IS AND THERE IS A CONSTANT RISK OF DEATH FROM SUDDEN LIGHTNING. Writing in all caps made it look like serious, didn't it?
-
-----
-[JavaCard.pro](http://javacard.pro)
+The casual: trademarks to their owners, copyrights to authors, software patents to hell, legal letters to ~~/dev/null~~ PGP key 0x307E3452. Everything is provided AS-IS AND THERE IS A CONSTANT RISK OF DEATH FROM SUDDEN LIGHTNING. Writing in all caps made it look like serious, didn't it?
