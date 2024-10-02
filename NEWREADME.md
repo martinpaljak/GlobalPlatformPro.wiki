@@ -22,9 +22,6 @@ GPPro provides an **easy to use** and **high level** interface that most of the 
    - PACE authentication and secure channel
    - Key Diversification templates
    - many bugs fixed, UX improved.
-  
-### Older news
- * GlobalPlatformPro [received a small recognition](https://github.com/martinpaljak/martinpaljak/blob/master/README.md#news) from Google Open Source as a Peer Bonus. (Thanks, [@konstantint](https://github.com/konstantint)!)
 
 # Get started!
 #### Grab the latest pre-built .JAR or .EXE from [release area](https://github.com/martinpaljak/GlobalPlatformPro/releases) and head to the [Getting Started guide in the wiki](https://github.com/martinpaljak/GlobalPlatformPro/wiki)
