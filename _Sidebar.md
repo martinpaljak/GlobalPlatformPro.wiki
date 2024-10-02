@@ -22,7 +22,7 @@
 
 **Development**
 * [[Building and dependancies|Building]]
+* [[History & similar projects]]
 
 **JavaCard ecosystem**
 * [[JavaCard Buyer's Guide]]
-* [[Similar projects]]
