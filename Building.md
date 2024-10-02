@@ -6,6 +6,16 @@ Building GlobalPlatformPro from the source is simple and straightforward. JDK 11
     ./mvnw verify
     # use ./tool/target/gp.jar
 
+
+### Included/used open source projects
+
+ * [BouncyCastle](https://www.bouncycastle.org/download/bouncy-castle-java/) for various cryptographic and utility purposes (MIT)
+ * [JOpt Simple](http://pholser.github.io/jopt-simple/) for parsing the command line (MIT)
+ * [apdu4j](https://github.com/martinpaljak/apdu4j) for APDU access/logging/replaying (MIT)
+ * [ber-tlv](https://github.com/evsinev/ber-tlv) by [@evsinev](https://github.com/evsinev) for TLV parsing and generation (Apache)
+ * [Launch4j](http://launch4j.sourceforge.net/) for generating the .exe (BSD/MIT)
+ 
+
 ## Maven dependency
 
 > [!NOTE]
