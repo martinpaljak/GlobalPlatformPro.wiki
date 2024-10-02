@@ -61,7 +61,7 @@ While `INITIALIZE UPDATE` command includes key diversification data in the respo
 > [!NOTE]
 > **If you do not know the diversification algorithm, do not ask for help**, but ask your card vendor for information and specification. Only the card vendor can help you.
 
-## Diversification templates (`next` feature)
+## Diversification templates (`master` feature)
 Diversification template can contain variables that are expanded based on the key type and diversification data returned by the card and hex literals.
 
   - `$0`..`$f` - positional data from the `INITIALIZE UPDATE` command response (KDD, Key Diversification Data)
