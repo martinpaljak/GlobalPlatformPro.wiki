@@ -37,7 +37,7 @@ $ export GP_READER="ACS ACR122U PICC Interface"
 ```
 
 ### `$GP_READER_IGNORE`
-To always ignore certain readers with GPPro, specify fragments of their names in `$GP_READER_IGNORE`, separated by semicolon.
+To always ignore certain readers with GPPro, specify fragments of their names in `$GP_READER_IGNORE`, separated by semicolon(s).
 
 ```shell
 $ export GP_READER_IGNORE="Yubikey;Alcor"
