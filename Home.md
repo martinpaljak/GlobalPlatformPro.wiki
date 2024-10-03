@@ -3,7 +3,7 @@
 > [!WARNING]
 > Wiki is still **Work In Progress**, and might be not complete or consistent with upcoming release/master branch.
 
-Load and manage applets on JavaCards from command line or from your Java project with a [Do What I Mean](http://en.wikipedia.org/wiki/DWIM) approach ([testimonials](./docs/Testimonials.md)).
+Load and manage applets on JavaCards from command line or from your Java project with a [Do What I Mean](http://en.wikipedia.org/wiki/DWIM) approach.
 
 GPPro provides an **easy to use** and **high level** interface that most of the time **JustWorks<sup>(TM)</sup>**, is **flexible** and **[100% open source](#license)**!
 
