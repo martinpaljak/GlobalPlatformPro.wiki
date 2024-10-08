@@ -90,5 +90,9 @@ These diversification schemes are built into GlobalPlatformPro and can be used b
 | `visa`  | `$0 $1 $2 $3 $8 $9 0xF0 $k $0 $1 $2 $3 $8 $9 0x0F $k`     |
 | `kdf3`  | `$_ 0x00 0x00 0x00 $k 0x00 $0 $1 $2 $3 $4 $5 $6 $7 $8 $9` |
 
+## Well-known test keys
+
+Thales/Gemalto cards often come locked with `-key 47454D5850524553534F53414D504C45 -key-kdf visa2`
+
 ## Custom key provider
 For keeping master keys in a HSM, fetching per-card keys from a database or for implementing custom key diversification methods, subclass `GPCardKeys`. TODO: using custom providers from command line
