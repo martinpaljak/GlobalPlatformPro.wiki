@@ -6,6 +6,25 @@ Building GlobalPlatformPro from the source is simple and straightforward. JDK 11
     ./mvnw verify
     # use ./tool/target/gp.jar
 
+## Installing necessary dependencies
+
+### Debian/Ubuntu
+```shell
+apt-get install --no-install-recommends libccid openjdk-11-jdk git
+```
+
+### Fedora/CentOS
+```shell
+yum install pcsc-lite-ccid java-11-openjdk-devel git
+service pcscd start # start PC/SC service
+```
+
+### FreeBSD
+```shell
+pkg install devel/libccid java/openjdk11 devel/git
+```
+
+
 
 ### Included/used open source projects
 
