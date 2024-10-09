@@ -5,7 +5,7 @@
 
 > [!NOTE]
 > - PACE is defined in [BSI TR-03110 Part 3 v2.21](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TR03110/BSI_TR-03110_Part-3-V2_2.pdf?__blob=publicationFile&v=1)
-> - GlobalPlatformPro currently supports only `id-PACE-ECDH-GM-AES-CBC-CMAC-256` with NIST and Brainpool curves and CAN.
+> - GlobalPlatformPro currently supports only `id-PACE-ECDH-GM-AES-CBC-CMAC-256` with 256 and 384 bit NIST and Brainpool curves and CAN.
 
 This is usually required when connecting to privacy-protected devices such as ID documents on the contactless interface. It depends on three inputs:
 - AID of the application doing the PACE authentication
