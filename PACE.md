@@ -22,7 +22,7 @@ gp -pace-sm A000000077010800070000FE00000100 -pace-curve secp256r1 -can 1234 -a 
 ```
 
 > [!IMPORTANT]
-> PACE secure channel is global, established before and not related to GlobalPlatform secure channel (SCP). Thus the APDU to be sent in PACE secure channel is "plaintext APDU" (--apdu), not the GlobalPlatform SCP protected APDU (--secure-apdu)
+> PACE secure channel is global, established before and not related to GlobalPlatform secure channel (SCP). Thus the APDU to be sent in PACE secure channel is "plaintext APDU" (`--apdu`), not the GlobalPlatform SCP protected APDU (`--secure-apdu`)
 
 ## Example #2 - PACE, authentication only
 Authenticate with PACE using BrainpoolP384r1, CAN "654321" via the application with AID `F0000000000001`, then continue by establishing GlobalPlatform secure channel with default keys (`0x40`..`0x4F`), and listing the auto-detected ISD contents:
