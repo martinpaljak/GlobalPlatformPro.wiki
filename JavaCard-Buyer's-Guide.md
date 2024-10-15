@@ -56,7 +56,6 @@ Also in small quantities. In alphabetical order:
  * [CryptoShop](http://www.cryptoshop.com/) (AT)
  * [MoTechno](http://www.motechno.com/) (DE)
  * [SmartcardFocus](http://www.smartcardfocus.com/) (UK, US)
- * [SmartcardSource](http://www.smartcardsource.com/) (CA)
 
 ## Similar documents
  * OpenDNSSEC 2012 [HSM Buyers' Guide](https://wiki.opendnssec.org/display/DOCREF/HSM+Buyers%27+Guide)
