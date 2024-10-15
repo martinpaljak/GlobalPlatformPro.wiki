@@ -13,7 +13,7 @@ Challenges and MAC-s in SCP03 (and earlier DES based SCP01/02) have always been 
 GPPro will try to upgrade to S16 mode automatically, if S8 is rejected by the card, but to request S16 mode manually add `-s16` to your command line.
 
 > [!IMPORTANT]
-> Always be as precise and exact as possible when specifying security properties (keys, algorithms etc). GPPro tries to be failsafe and helpful, but trying incorrect parameters can result in a locked up card!
+> Always be as precise and exact as possible when specifying security properties (keys, algorithms etc). GPPro tries to be both failsafe as well as helpful, but trying incorrect parameters _can_ result in a locked up card!
 
 
 ## Querying card state
