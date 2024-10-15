@@ -1,4 +1,4 @@
-GlobalPlatformPro supports `SCP01`, `SCP02` and `SCP03` Secure Channel protocols.
+GlobalPlatformPro supports `SCP01`, `SCP02` and `SCP03` (with S16) Secure Channel protocols.
 
 By default it tries to connect to the card manager via ISD, by issuing an empty SELECT (and parsing the returned data for actual AID).
 Secure channel can be opened with ISD, any supplementary security domains (SSD-s) or any on-card applets that use the Global Platform secure channel capability.
@@ -7,6 +7,14 @@ To connect to a specific AID, use `-connect` to specify it. Alternatively, the A
 ```shell
 gp -connect 112233445566 -dvl
 ```
+### SCP03 with enhanced security (S16 mode)
+Challenges and MAC-s in SCP03 (and earlier DES based SCP01/02) have always been 8 bytes, what for SCP03 means a truncated MAC. Amendment D v1.2 introduces strengthened security with 128bit challenges and MAC-s.
+
+GPPro will try to upgrade to S16 mode automatically, if S8 is rejected by the card, but to request S16 mode manually add `-s16` to your command line.
+
+> [!IMPORTANT]
+> Always be as precise and exact as possible when specifying security properties (keys, algorithms etc). GPPro tries to be failsafe and helpful, but trying incorrect parameters can result in a locked up card!
+
 
 ## Querying card state
 If you are connecting to a security domain (ISD or SSD) on the card, you can query interesting information.
