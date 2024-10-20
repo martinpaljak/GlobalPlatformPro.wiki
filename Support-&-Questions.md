@@ -9,7 +9,7 @@
 - Please follow the simple rules:
   - Only messages in English
   - Only plaintext logs. No screenshots, pictures, word documents etc
-  - No generic questions about java/linux/windows/globalplatform. Questions about jcshell/gpshell/gpj/something else shall be ignored.
+  - No generic questions about java/linux/windows/globalplatform in issues. Questions in Discussions about jcshell/gpshell/gpj/something else shall be ignored.
   - Please keep in mind the [XY problem](https://xyproblem.info)!
   - If still unsure, first read about [asking questions](http://www.catb.org/esr/faqs/smart-questions.html)
 - Support the development improvement of GlobalPlatformPro by [sponsoring](https://github.com/sponsors/martinpaljak)
