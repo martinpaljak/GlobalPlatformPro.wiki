@@ -3,7 +3,7 @@
 > [!CAUTION]
 > **Too many tries (usually 3 or 10) with incorrect keys can irreversibly lock (brick) your card!**
 
-The `gp` command line tool (and all command samples) use the `40..4F` test key by default (equivalent of specifying `-key default` from the command line). This is convenient for development and testing, as one does not need to specify the key information repeatedly, which facilitates simple and easy command line usage. For real life cards and real life usage scenarios you probably need to use real, per-card keys. 
+The `gp` command line tool (and all command samples) use the `40..4F` test key by default (equivalent of specifying `-key default` from the command line). This is convenient for development and testing, as one does not need to specify the key information repeatedly, which facilitates simple and easy command line usage. For real life cards and real life usage scenarios you probably need to use random, per-card keys. 
 
 > [!WARNING]
 > If you do not have the keys, do not ask for help on Github, but ask your card vendor for the keys instead. **Only the card vendor can help you.**
