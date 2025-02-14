@@ -32,7 +32,7 @@ If however a single key is used for all three purposes (ie. as is such with the 
 - $GP_KEY (for a single key)
 
 > [!NOTE]
-> Environment variables will be overwritten whenever stricly specified by the CLI (as in: `-key-enc`, `-key-mac`, `-key-dek`) 
+> Environment variables will be overridden whenever given on the command line (as with: `-key-enc`, `-key-mac`, `-key-dek`) 
 
 ## Setting new keys (locking)
 > [!TIP]
