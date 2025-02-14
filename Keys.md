@@ -31,8 +31,15 @@ If however a single key is used for all three purposes (ie. as is such with the 
 - $GP_KEY_DEK
 - $GP_KEY (for a single key)
 
-> [!TIP]
+> [!NOTE]
 > Environment variables will be overwritten whenever stricly specified by the CLI (as in: `-key-enc`, `-key-mac`, `-key-dek`) 
+
+## Setting new keys (locking)
+> [!TIP]
+> Think of it like this: you open a lock with a key (need to specify the key in use with `--key`) and lock it with another key (need to specify key with the `--lock` options).
+
+A key is always needed to talk to a card. The key can be replaced with `--lock`. Old versions of GPPro had an `--unlock` option, which meant "lock the card with default keys". This can be achieved with `--lock default`. Same options as for `--key` are available for `--lock` (`-lock-enc`, `-lock-mac`, `-lock-dek`).
+
 
 ## Diversification
 
