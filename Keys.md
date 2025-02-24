@@ -22,7 +22,10 @@ However, if you're in possesion of such keys and they are noticeably different f
 - `-key-mac`
 - `-key-dek`
 
-If however a single key is used for all three purposes (ie. as is such with the default test key `40..4F`), use -key to specify it. 
+If however a single key is used for all three purposes (ie. as is such with the default test key `40..4F`), use `-key` to specify it. 
+
+> [!CAUTION]
+> **Too many tries (usually 3 or 10) with incorrect keys can irreversibly lock (brick) your card!**
 
 **Alternatively set the keys using environment variables:**
 
@@ -42,6 +45,8 @@ A key is always needed to talk to a card. The key can be replaced with `--lock`.
 
 
 ## Diversification
+> [!CAUTION]
+> **Too many tries (usually 3 or 10) with incorrect keys can irreversibly lock (brick) your card!**
 
 In order to ensure robust security features, each card should have different keys. This process is achieved by 
 **Key Diversification** - which derives unique per-card keys from a master key by incorporating unique card-specific data to each derived key.
