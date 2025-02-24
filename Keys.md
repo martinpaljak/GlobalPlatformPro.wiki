@@ -27,7 +27,7 @@ If however a single key is used for all three purposes (ie. as is such with the 
 > [!CAUTION]
 > **Too many tries (usually 3 or 10) with incorrect keys can irreversibly lock (brick) your card!**
 
-**Alternatively set the keys using environment variables:**
+AS an alternative you may set the keys using environment variables:
 
 - $GP_KEY_ENC
 - $GP_KEY_MAC
@@ -35,7 +35,7 @@ If however a single key is used for all three purposes (ie. as is such with the 
 - $GP_KEY (for a single key)
 
 > [!NOTE]
-> Environment variables will be overridden whenever given on the command line (as with: `-key-enc`, `-key-mac`, `-key-dek`) 
+> Environment variables will be overridden whenever key is given on the command line (with: `-key*`) 
 
 ## Setting new keys (locking)
 > [!TIP]
