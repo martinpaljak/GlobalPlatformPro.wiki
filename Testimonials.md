@@ -3,6 +3,11 @@
 Both developers and end-users like the simplicity and usability of GlobalPlatformPro. Here are some testimonials.
 
 ----
+> big reccs for an ACR1252U/ACR122U with globalplatformpro if youre handling smartcards super intuitive and well documented.
+>
+> u/rightwires on Reddit
+
+----
 
 In 2023 GlobalPlatformPro [received a small recognition](https://github.com/martinpaljak/martinpaljak/blob/master/README.md#news) from Google Open Source as a Peer Bonus. (Thanks, [@konstantint](https://github.com/konstantint)!)
 
