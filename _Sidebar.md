@@ -3,7 +3,6 @@
   * [[Installing|Getting started#installing|]]
   * [[Choosing the reader|Getting started#choosing-the-reader]]
 * **[Support GlobalPlatformPro development](https://github.com/sponsors/martinpaljak)**
-* [[Glossary]]
 * [[Environment variables]]
 * [[Keys]]
   * [[Plaintext keys|Keys#plaintext-keys]]
@@ -19,8 +18,9 @@
 * [[Lifecycle management]]
   * [[OP_READY & INITIALIZED|Lifecycle management#op_ready-and-initialized-stages]]
   * [[SECURED|Lifecycle management#secured-stage]]
+* [[Personalization]]
 * [[Supplementary security domains]]
-* [[DAP Verification|DAP verification]]
+* [[DAP Verification|Supplementary-Security-Domains#working-with-mandatory-dap]]
 * [[Delegated management &amp; receipts|Delegated Management]]
 * [[PACE]]
 

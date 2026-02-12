@@ -24,7 +24,7 @@ ICPersonalizationDate=0000 (2010-01-01)
 ICPersonalizationEquipmentID=00000000
 ```
 
-The date format is not universally and reliably defined. To set the Pre-Personalization information, use `$ gp -set-pre-perso XXXXXXXXXXXXXXXX`. To set Peronalization information, use `$ gp -set-perso XXXXXXXXXXXXXXXX`. To automagically set the date portion (bytes on position 3 and 4) to current date, specify `-today`.
+The date format is not universally and reliably defined. To set the Pre-Personalization information, use `$ gp -set-pre-perso XXXXXXXXXXXXXXXX`. To set Personalization information, use `$ gp -set-perso XXXXXXXXXXXXXXXX`. To automagically set the date portion (bytes on position 3 and 4) to current date, specify `-today`.
 
 `$ gp -set-pre-perso 1111111111111111 -set-perso 2222222222222222 -today` would give as a result:
 

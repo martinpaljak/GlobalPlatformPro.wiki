@@ -8,7 +8,7 @@ To connect to a specific AID, use `-connect` to specify it. Alternatively, the A
 gp -connect 112233445566 -dvl
 ```
 ### SCP03 with enhanced security (S16 mode)
-Challenges and MAC-s in SCP03 (and earlier DES based SCP01/02) have always been 8 bytes, what for SCP03 means a truncated MAC. Amendment D v1.2 introduces strengthened security with 128bit challenges and MAC-s.
+Challenges and MAC-s in SCP03 (and earlier DES based SCP01/02) have always been 8 bytes, what for SCP03 means a truncated MAC. Amendment D v1.1.1 introduces strengthened security with 128bit challenges and MAC-s.
 
 GPPro will try to upgrade to S16 mode automatically, if S8 is rejected by the card, but to request S16 mode manually add `-s16` to your command line.
 
@@ -19,7 +19,7 @@ GPPro will try to upgrade to S16 mode automatically, if S8 is rejected by the ca
 ## Querying card state
 If you are connecting to a security domain (ISD or SSD) on the card, you can query interesting information.
 
-To get information about the keys on the card, use `-i` / `--info`. This command can be used without opening a secure channel, but just specifying the security domain AID with `-connect`, and will fetch and parse various informational data elements, such as CPLC, Card Recognition Data and information about keys in the security domain.
+To get information about the keys on the card, use `-i` / `--info`. This command can be used without opening a secure channel, but just specifying the AID with `-connect` (security domain or applet), and will fetch and parse various informational data elements, such as CPLC, Card Recognition Data and information about keys.
 
 To list the contents of the security domain, use `-l` / `--list`. This will issue the Global Platform `GET STATUS` command and display the result in a nicely readable format, starting with the Issuer Security Domain (ISD).
 
@@ -46,7 +46,7 @@ PKG: A0000000620202 (LOADED)
 
 How to interpret the output:
 - Issuer Security Domain has a special name - `ISD`.
-- Other types are instantiated applets (`APP`), supplementary security domains (`DOM`) and loaded CAP files (`PKG`) that are called _Executable Load Files_ in the specification
+- Other types are instantiated applets (`APP`), supplementary security domains (`SSD`) and loaded CAP files (`PKG`) that are called _Executable Load Files_ in the specification
 - Each entity has the associated lifecycle (like `OP_READY` or `SELECTABLE` or `LOADED`)
 - Applications and security domains also have privileges.
 

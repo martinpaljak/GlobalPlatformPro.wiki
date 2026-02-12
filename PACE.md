@@ -15,7 +15,7 @@ This is usually required when connecting to privacy-protected devices such as ID
 Depending on the card configuration, once the authentication has been done, communication can continue in "plaintext", or with PACE-SM secure messaging (encrypted and authenticated).
 
 ## Example #1 - PACE with secure messaging
-Authenticate with PACE using P-256, CAN "123456" via the application with AID `A000000077010800070000FE00000100`, then send an APDU of `00200001043132333400` via the PACE secure messaging channel:
+Authenticate with PACE using P-256, CAN "1234" via the application with AID `A000000077010800070000FE00000100`, then send an APDU of `00200001043132333400` via the PACE secure messaging channel:
 
 ```shell
 gp -pace-sm A000000077010800070000FE00000100 -pace-curve secp256r1 -can 1234 -a 00200001043132333400
@@ -34,5 +34,5 @@ gp -pace F0000000000001 -pace-curve brainpoolp384r1 -can 654321 -l
 > [!NOTE]
 > In theory, PACE secure channel and GlobalPlatform secure channel can be nested. In practice, this might not be allowed.
 
-> [!TIP]
-> Use the `--force` to ignore the failure of mutual authentication step of PACE
+> [!WARNING]
+> PACE authentication failure always results in a non-zero exit code.

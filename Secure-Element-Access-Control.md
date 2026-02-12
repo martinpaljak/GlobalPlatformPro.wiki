@@ -1,3 +1,6 @@
+> [!WARNING]
+> These commands are not currently implemented in GlobalPlatformPro.
+
 SE Access Control commands used to list, add & delete access rules according to Global Platform Secure Element Access Control v1.0 https://github.com/bertrandmartel/aram-applet
 
 

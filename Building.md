@@ -1,5 +1,5 @@
 # Building GlobalPlatformPro from source
-Building GlobalPlatformPro from the source is simple and straightforward. JDK 11 LTS (or newer) is required.
+Building GlobalPlatformPro from the source is simple and straightforward. JDK 17 LTS (or newer) is required.
 
     git clone https://github.com/martinpaljak/GlobalPlatformPro
     cd GlobalPlatformPro
@@ -10,18 +10,18 @@ Building GlobalPlatformPro from the source is simple and straightforward. JDK 11
 
 ### Debian/Ubuntu
 ```shell
-apt-get install --no-install-recommends libccid openjdk-11-jdk git
+apt-get install --no-install-recommends libccid openjdk-17-jdk git
 ```
 
 ### Fedora/CentOS
 ```shell
-yum install pcsc-lite-ccid java-11-openjdk-devel git
+yum install pcsc-lite-ccid java-17-openjdk-devel git
 service pcscd start # start PC/SC service
 ```
 
 ### FreeBSD
 ```shell
-pkg install devel/libccid java/openjdk11 devel/git
+pkg install devel/libccid java/openjdk17 devel/git
 ```
 
 
@@ -31,7 +31,6 @@ pkg install devel/libccid java/openjdk11 devel/git
  * [BouncyCastle](https://www.bouncycastle.org/download/bouncy-castle-java/) for various cryptographic and utility purposes (MIT)
  * [JOpt Simple](http://pholser.github.io/jopt-simple/) for parsing the command line (MIT)
  * [apdu4j](https://github.com/martinpaljak/apdu4j) for APDU access/logging/replaying (MIT)
- * [ber-tlv](https://github.com/evsinev/ber-tlv) by [@evsinev](https://github.com/evsinev) for TLV parsing and generation (Apache)
  * [Launch4j](http://launch4j.sourceforge.net/) for generating the .exe (BSD/MIT)
  
 

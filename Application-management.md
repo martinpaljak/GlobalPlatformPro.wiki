@@ -10,7 +10,7 @@
     * Object's type, lifecycle state and privileges are listed below the `AID` line
     * Applications have type `APP` and a state (like `SELECTABLE`) and privileges (like `CardReset`)
     * Executable Modules (type `PKG`, representing Java packages) are listed together with applets in them (which can be initiated with `--create`)
-    * Security Domains have type `DOM`
+    * Security Domains have type `SSD`
 
 
  * Delete package ```D27600012401``` and all applets from it:

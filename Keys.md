@@ -85,7 +85,7 @@ Diversification template can contain variables that are expanded based on the ke
 Whitespace and any '0x' in front of literal hex is removed. A valid template that can be provided with `--key-kdf` looks like this (EMV):
 
 ```shell
---key-kdf '$4 $5 $6 $7 $8 $9 FF $k $4 $5 $6 $7 $8 $9 0F $k'
+--key-kdf '$4 $5 $6 $7 $8 $9 F0 $k $4 $5 $6 $7 $8 $9 0F $k'
 ```
 
 > [!TIP]
